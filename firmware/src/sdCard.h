@@ -1,10 +1,10 @@
+#pragma once
+
+#include <Arduino.h>
 #include "pins.h"
 #include <SD.h>
 #include <SPI.h>
 
 void sdInit();
-// void writeData();
-// void readData();
-// void editData();
-// void deleteData();
-void createPlaylist();
+void createPlaylist(const char *playlist);
+void printDir(const char *dirname, uint8_t levels = 0);
